@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/dat108-h2026.iml" filepath="$PROJECT_DIR$/.idea/dat108-h2026.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f01-hallo-dat108/f01-hallo-dat108.iml" filepath="$PROJECT_DIR$/forelesninger/f01-hallo-dat108/f01-hallo-dat108.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f01-interface-klasse-objekt-losning/f01-interface-klasse-objekt-losning.iml" filepath="$PROJECT_DIR$/forelesninger/f01-interface-klasse-objekt-losning/f01-interface-klasse-objekt-losning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f02-sortering-utplukk-fyllinn/f02-sortering-utplukk-fyllinn.iml" filepath="$PROJECT_DIR$/forelesninger/f02-sortering-utplukk-fyllinn/f02-sortering-utplukk-fyllinn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f02-sortering-utplukk-losning/f02-sortering-utplukk-losning.iml" filepath="$PROJECT_DIR$/forelesninger/f02-sortering-utplukk-losning/f02-sortering-utplukk-losning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f03-recapf02-people-fyllinn/f03-recapf02-people-fyllinn.iml" filepath="$PROJECT_DIR$/forelesninger/f03-recapf02-people-fyllinn/f03-recapf02-people-fyllinn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f03-recapf02-people-losning/f03-recapf02-people-losning.iml" filepath="$PROJECT_DIR$/forelesninger/f03-recapf02-people-losning/f03-recapf02-people-losning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f04-metoderefs-streams-fyllinn/f04-metoderefs-streams-fyllinn.iml" filepath="$PROJECT_DIR$/forelesninger/f04-metoderefs-streams-fyllinn/f04-metoderefs-streams-fyllinn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f04-metoderefs-streams-losning/f04-metoderefs-streams-losning.iml" filepath="$PROJECT_DIR$/forelesninger/f04-metoderefs-streams-losning/f04-metoderefs-streams-losning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f05-streams2-fyllinn/f05-streams2-fyllinn.iml" filepath="$PROJECT_DIR$/forelesninger/f05-streams2-fyllinn/f05-streams2-fyllinn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f05-streams2-losning/f05-streams2-losning.iml" filepath="$PROJECT_DIR$/forelesninger/f05-streams2-losning/f05-streams2-losning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/forelesninger/f06-traader-intro-fyllinn/f06-traader-intro-fyllinn.iml" filepath="$PROJECT_DIR$/forelesninger/f06-traader-intro-fyllinn/f06-traader-intro-fyllinn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/oppgaver/oppgaver.iml" filepath="$PROJECT_DIR$/oppgaver/oppgaver.iml" />
+    </modules>
+  </component>
+</project>
